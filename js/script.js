@@ -3,7 +3,7 @@
 
   // Replace this with the school's official WhatsApp number, including country code.
   // Example format for India: 919876543210 (digits only).
-  const SCHOOL_WHATSAPP_NUMBER = "";
+  const SCHOOL_WHATSAPP_NUMBER = "+917033976249";
   const DEFAULT_MESSAGE = "Hello ABC Public School, I would like to know more about admission for my child. Please share the details.";
 
   const header = document.querySelector(".site-header");
