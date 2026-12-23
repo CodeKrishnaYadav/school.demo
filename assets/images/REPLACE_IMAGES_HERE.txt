@@ -1,0 +1,1 @@
+Replace illustrative remote stock photos in index.html and css/style.css with school-approved photographs. See README.md.
